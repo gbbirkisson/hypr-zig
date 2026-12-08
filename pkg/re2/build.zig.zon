@@ -9,7 +9,7 @@
         // renovate: datasource=github-releases depName=google/re2 versioning=regex:^(?<major>\d{4})-(?<minor>\d{2})-(?<patch>\d{2})$
         .upstream = .{
             .url = "https://github.com/google/re2/archive/refs/tags/2026-12-08.tar.gz",
-            .hash = "N-V-__8AADh_GQCXgElXgN0nNsUTPyvRCYHP5ZgNg3zFAl2e",
+            .hash = "N-V-__8AAOGMGQDyiRYvyJgrkMugpTOVmHgBztEOFBofMzFm",
         },
     },
     .paths = .{
