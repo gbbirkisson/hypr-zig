@@ -8,7 +8,7 @@
         // renovate: datasource=github-releases depName=KhronosGroup/glslang
         .upstream = .{
             .url = "https://github.com/KhronosGroup/glslang/archive/refs/tags/16.7.0.tar.gz",
-            .hash = "N-V-__8AAMmpvgL92dJGQdndHv_3KUj32P-C6QWT83-1-lEM",
+            .hash = "N-V-__8AAMSu0gJ-ztGeS7yCqHzGJ_fKt_awJSdDYRgDq4Uv",
         },
     },
     .paths = .{
