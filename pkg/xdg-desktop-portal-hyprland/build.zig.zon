@@ -17,7 +17,7 @@
         // libc++); master's picker uses hyprtoolkit. Switch to release tags once a release ships it.
         // renovate: datasource=git-refs depName=xdg-desktop-portal-hyprland packageName=https://github.com/hyprwm/xdg-desktop-portal-hyprland currentValue=master
         .upstream = .{
-            .url = "https://github.com/hyprwm/xdg-desktop-portal-hyprland/archive/58ce20dc8a18e6888cb1be5c65dd85afe1d1c212.tar.gz",
+            .url = "https://github.com/hyprwm/xdg-desktop-portal-hyprland/archive/e3dc7d467ddadaec146e0031a121b270c045194a.tar.gz",
             .hash = "N-V-__8AAKmGBQBghSWztV8lbc77iYiBahMSEUf5y-1JOvZS",
         },
     },
