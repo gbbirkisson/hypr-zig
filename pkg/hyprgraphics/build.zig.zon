@@ -9,7 +9,7 @@
         // renovate: datasource=github-tags depName=hyprwm/hyprgraphics
         .upstream = .{
             .url = "https://github.com/hyprwm/hyprgraphics/archive/refs/tags/v0.8.0.tar.gz",
-            .hash = "N-V-__8AAAQ7CwA5m5Hy5uVIvMzQnZWz29ycOY6jdFeaCjhO",
+            .hash = "N-V-__8AAJw3DACj9XGY9j0Rm-1lbjlCVDoYIPWTVhV8iVoa",
         },
     },
     .paths = .{
