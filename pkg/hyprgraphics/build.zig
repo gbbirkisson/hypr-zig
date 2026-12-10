@@ -29,6 +29,8 @@ pub fn build(b: *std.Build) !void {
         "pixman-1",
     }) |l|
         mod.linkSystemLibrary(l, .{});
+    // giflib ships no pkg-config file.
+    mod.linkSystemLibrary("gif", .{ .use_pkg_config = .no });
     mod.addCSourceFiles(.{
         .root = upstream.path(""),
         // JXL and AVIF are optional upstream and not built.

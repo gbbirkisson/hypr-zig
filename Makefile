@@ -21,6 +21,7 @@ DEPS += \
 	libpango1.0-dev
 # Images: hyprcursor, hyprgraphics, hyprpaper
 DEPS += \
+	libgif-dev \
 	libjpeg-dev \
 	libmagic-dev \
 	libpng-dev \

@@ -10,11 +10,16 @@ const wayland_protocols = [_][]const u8{
     "stable/viewporter/viewporter.xml",
     "stable/xdg-shell/xdg-shell.xml",
     "staging/cursor-shape/cursor-shape-v1.xml",
+    "staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml",
+    "staging/ext-image-capture-source/ext-image-capture-source-v1.xml",
+    "staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml",
     "staging/ext-session-lock/ext-session-lock-v1.xml",
     "staging/fractional-scale/fractional-scale-v1.xml",
     "staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml",
     "unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml",
     "unstable/text-input/text-input-unstable-v3.xml",
+    "unstable/xdg-decoration/xdg-decoration-unstable-v1.xml",
+    "unstable/xdg-output/xdg-output-unstable-v1.xml",
 };
 
 // Upstream's generateShaderIncludes.sh writes into its working directory; same output here.

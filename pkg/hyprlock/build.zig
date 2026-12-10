@@ -29,6 +29,7 @@ pub fn build(b: *std.Build) !void {
     for (wayland_protocols) |xml|
         try protos.append(b.allocator, util.hyprwaylandProtocol(b, scanner, gen, wp.path(b, xml), std.fs.path.stem(xml), .{ .side = .client }).?);
     try protos.append(b.allocator, util.hyprwaylandProtocol(b, scanner, gen, upstream.path("protocols/wlr-screencopy-unstable-v1.xml"), "wlr-screencopy-unstable-v1", .{ .side = .client }).?);
+    try protos.append(b.allocator, util.hyprwaylandProtocol(b, scanner, gen, upstream.path("protocols/hyprland-surface-v1.xml"), "hyprland-surface-v1", .{ .side = .client }).?);
     try protos.append(b.allocator, util.hyprwaylandProtocol(b, scanner, gen, wayland.namedLazyPath("wayland-xml"), "wayland", .{ .side = .client, .flags = &.{"--wayland-enums"}, .provided = &@import("wayland").protocols }).?);
 
     const flags: []const []const u8 = &.{
