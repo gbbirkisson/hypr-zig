@@ -67,7 +67,6 @@ DEPS += \
 	liblcms2-dev \
 	libreadline-dev \
 	libxcb-composite0-dev \
-	libxcb-errors-dev \
 	libxcb-icccm4-dev \
 	libxcb-render0-dev \
 	libxcb-res0-dev \

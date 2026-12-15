@@ -28,7 +28,7 @@ const apps = [_]App{
 };
 
 // Libraries built by this repo; none may appear as a direct shared dependency of a binary.
-const static_only = "libhypr|libaquamarine|libwayland-(server|client|egl)|libinput\\.|libxkbcommon\\.|libxkbregistry|liblua|libre2|libabsl|libmuparser|libglslang|libudis86|libpugixml|libdisplay-info|libsdbus|libdate|libsigc|libglibmm|libgiomm|libcairomm|libpangomm|libatkmm|libgdkmm|libgtkmm|libjsoncpp|libfmt\\.|libspdlog|libgtk-layer-shell|libstdc\\+\\+";
+const static_only = "libhypr|libaquamarine|libwayland-(server|client|egl)|libinput\\.|libxkbcommon\\.|libxkbregistry|liblua|libre2|libabsl|libmuparser|libglslang|libudis86|libxcb-errors|libpugixml|libdisplay-info|libsdbus|libdate|libsigc|libglibmm|libgiomm|libcairomm|libpangomm|libatkmm|libgdkmm|libgtkmm|libjsoncpp|libfmt\\.|libspdlog|libgtk-layer-shell|libstdc\\+\\+";
 
 const check_script =
     \\for f; do

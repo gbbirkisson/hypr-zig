@@ -1,0 +1,23 @@
+.{
+    .name = .xcb_errors,
+    .version = "0.0.0",
+    .fingerprint = 0xa93adc5db2315db3,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .build_util = .{ .path = "../build-util" },
+        // renovate: datasource=gitlab-tags depName=xorg/lib/libxcb-errors registryUrl=https://gitlab.freedesktop.org extractVersion=^xcb-util-errors-(?<version>.+)$
+        .upstream = .{
+            .url = "https://gitlab.freedesktop.org/xorg/lib/libxcb-errors/-/archive/xcb-util-errors-1.0.1/archive.tar.gz",
+            .hash = "N-V-__8AAKyyAABbdR7sGnIMkkZEiBMEDA0-72JjuARTbvdn",
+        },
+        // renovate: datasource=gitlab-tags depName=xorg/proto/xcbproto registryUrl=https://gitlab.freedesktop.org extractVersion=^xcb-proto-(?<version>.+)$
+        .xcb_proto = .{
+            .url = "https://gitlab.freedesktop.org/xorg/proto/xcbproto/-/archive/xcb-proto-1.17.0/archive.tar.gz",
+            .hash = "N-V-__8AAFnMDACdXT5YIakLgEMFZ-K7ZICgB18p8xKobHjk",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}

@@ -156,6 +156,7 @@ pub fn build(b: *std.Build) !void {
         .{ "re2", "re2" },
         .{ "sdbus_cpp", "sdbus-c++" },
         .{ "udis86", "udis86" },
+        .{ "xcb_errors", "xcb-errors" },
     }) |d| mod.linkLibrary(b.dependency(d[0], opts).artifact(d[1]));
     mod.linkLibrary(wayland.artifact("wayland-server"));
     for ([_][]const u8{
@@ -174,7 +175,6 @@ pub fn build(b: *std.Build) !void {
         "uuid",
         "xcb",
         "xcb-composite",
-        "xcb-errors",
         "xcb-icccm",
         "xcb-render",
         "xcb-res",
