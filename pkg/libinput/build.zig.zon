@@ -7,7 +7,7 @@
         .build_util = .{ .path = "../build-util" },
         // renovate: datasource=gitlab-tags depName=libinput/libinput registryUrl=https://gitlab.freedesktop.org
         .upstream = .{
-            .url = "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.0/archive.tar.gz",
+            .url = "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.1/archive.tar.gz",
             .hash = "N-V-__8AAGFadwA5Ilp97uceHB3d4tQn_5YS-5Ms2_XzBGlF",
         },
     },
