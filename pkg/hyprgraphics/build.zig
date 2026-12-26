@@ -25,6 +25,7 @@ pub fn build(b: *std.Build) !void {
         "libpng",
         "librsvg-2.0",
         "libwebp",
+        "libwebpdemux",
         "pangocairo",
         "pixman-1",
     }) |l|

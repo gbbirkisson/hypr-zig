@@ -11,11 +11,13 @@ const wayland_protocols = [_][]const u8{
     "stable/xdg-shell/xdg-shell.xml",
     "staging/cursor-shape/cursor-shape-v1.xml",
     "staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml",
+    "staging/ext-idle-notify/ext-idle-notify-v1.xml",
     "staging/ext-image-capture-source/ext-image-capture-source-v1.xml",
     "staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml",
     "staging/ext-session-lock/ext-session-lock-v1.xml",
     "staging/fractional-scale/fractional-scale-v1.xml",
     "staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml",
+    "unstable/idle-inhibit/idle-inhibit-unstable-v1.xml",
     "unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml",
     "unstable/text-input/text-input-unstable-v3.xml",
     "unstable/xdg-decoration/xdg-decoration-unstable-v1.xml",
@@ -53,7 +55,8 @@ pub fn build(b: *std.Build) !void {
     var protos: std.ArrayList([]const u8) = .empty;
     for (wayland_protocols) |xml|
         if (util.hyprwaylandProtocol(b, scanner, gen, wp.path(b, xml), std.fs.path.stem(xml), .{ .side = .client, .provided = provided })) |c| try protos.append(b.allocator, c);
-    if (util.hyprwaylandProtocol(b, scanner, gen, upstream.path("protocols/wlr-layer-shell-unstable-v1.xml"), "wlr-layer-shell-unstable-v1", .{ .side = .client, .provided = provided })) |c| try protos.append(b.allocator, c);
+    for ([_][]const u8{ "wlr-layer-shell-unstable-v1", "wlr-foreign-toplevel-management-unstable-v1" }) |name|
+        if (util.hyprwaylandProtocol(b, scanner, gen, upstream.path(b.fmt("protocols/{s}.xml", .{name})), name, .{ .side = .client, .provided = provided })) |c| try protos.append(b.allocator, c);
     if (util.hyprwaylandProtocol(b, scanner, gen, wayland.namedLazyPath("wayland-xml"), "wayland", .{ .side = .client, .flags = &.{"--wayland-enums"}, .provided = provided })) |c| try protos.append(b.allocator, c);
 
     const shaders = b.addSystemCommand(&.{ "sh", "-c", shader_script, "sh" });
