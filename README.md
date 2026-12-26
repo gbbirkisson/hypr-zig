@@ -18,6 +18,7 @@ Build Hyprland ecosystem with the Zig build system
   * [All](#all)
   * [Single](#single)
 * [Debug build](#debug-build)
+* [Screen sharing (xdph)](#screen-sharing-xdph)
 * [Dark mode (GTK)](#dark-mode-gtk)
 
 <!-- vim-markdown-toc -->
@@ -88,6 +89,18 @@ sudo install -Dm755 -t /usr/local/bin zig-out-debug/bin/waybar
 ```
 
 `zig build -l` lists the app steps.
+
+## Screen sharing (xdph)
+
+`~/.config/hypr/xdph.conf`:
+
+```
+screencopy {
+    allow_token_by_default = true        # remember choice; chromium prompts per capturer otherwise
+    cursor_mode = 2                      # show cursor
+    custom_picker_binary = share-picker  # picker with previews
+}
+```
 
 ## Dark mode (GTK)
 

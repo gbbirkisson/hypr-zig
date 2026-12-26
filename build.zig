@@ -19,6 +19,7 @@ const apps = [_]App{
     } },
     .{ .pkg = "hyprlock", .step = "hyprlock", .bins = &.{"hyprlock"} },
     .{ .pkg = "hyprpaper", .step = "hyprpaper", .bins = &.{"hyprpaper"} },
+    .{ .pkg = "share_picker", .step = "share-picker", .bins = &.{"share-picker"} },
     .{ .pkg = "waybar", .step = "waybar", .bins = &.{"waybar"} },
     .{ .pkg = "wofi", .step = "wofi", .bins = &.{"wofi"} },
     .{ .pkg = "xdg_desktop_portal_hyprland", .step = "xdg-desktop-portal-hyprland", .bins = &.{
