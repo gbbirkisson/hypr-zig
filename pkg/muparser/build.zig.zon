@@ -7,7 +7,7 @@
         .build_util = .{ .path = "../build-util" },
         // renovate: datasource=github-releases depName=beltoforion/muparser
         .upstream = .{
-            .url = "https://github.com/beltoforion/muparser/archive/refs/tags/v2.3.5.tar.gz",
+            .url = "https://github.com/beltoforion/muparser/archive/refs/tags/v2.4.0.tar.gz",
             .hash = "N-V-__8AABo7CADYxxb-N-XgSL5UeROS8pe1IvIrBY91DJzJ",
         },
     },
