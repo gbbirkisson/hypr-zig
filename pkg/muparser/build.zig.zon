@@ -8,7 +8,7 @@
         // renovate: datasource=github-releases depName=beltoforion/muparser
         .upstream = .{
             .url = "https://github.com/beltoforion/muparser/archive/refs/tags/v2.4.0.tar.gz",
-            .hash = "N-V-__8AABo7CADYxxb-N-XgSL5UeROS8pe1IvIrBY91DJzJ",
+            .hash = "N-V-__8AAPJ7DwCbe2zpyStg0Fdc8D3uh6JVXYjEJH9Ta0pg",
         },
     },
     .paths = .{
